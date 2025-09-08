@@ -1,0 +1,162 @@
+/* General Reset */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000;
+    color: #fff;
+    padding: 10px 20px;
+}
+
+.navbar .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.navbar nav ul {
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar nav ul li {
+    margin: 0 15px;
+}
+
+.navbar nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1rem;
+}
+
+.navbar .search-bar {
+    display: flex;
+    align-items: center;
+}
+
+.navbar .search-bar input {
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 5px;
+}
+
+.navbar .icons a {
+    margin: 0 5px;
+    text-decoration: none;
+    font-size: 1.5rem;
+    color: #fff;
+}
+
+
+.membership-container {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.points-box {
+    display: inline-block;
+    background-color: #f3e9d9;
+    padding: 20px 30px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.star-icon {
+    font-size: 50px;
+    color: gold;
+}
+
+.points-text h1 {
+    margin: 10px 0;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.redeem-button {
+    background-color: #9b59b6;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.redeem-button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+/* General popup container */
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.6); /* Dimmed background */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+/* Popup content */
+.popup-content {
+    background: #fff;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    width: 300px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    animation: popup-fade-in 0.3s ease-in-out; /* Smooth fade-in animation */
+}
+
+/* Close button */
+.close-popup {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #6c63ff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.close-popup:hover {
+    background-color: #594ad8; /* Darker hover effect */
+}
+
+/* Popup title */
+.popup-content h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #6c63ff;
+}
+
+/* Popup message */
+.popup-content p {
+    font-size: 16px;
+    color: #333;
+}
+
+/* Animation for popup */
+@keyframes popup-fade-in {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}

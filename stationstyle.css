@@ -1,0 +1,244 @@
+/* General Reset */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000;
+    color: #fff;
+    padding: 10px 20px;
+}
+
+.navbar .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.navbar nav ul {
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar nav ul li {
+    margin: 0 15px;
+}
+
+.navbar nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1rem;
+}
+
+.navbar .search-bar {
+    display: flex;
+    align-items: center;
+}
+
+.navbar .search-bar input {
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 5px;
+}
+
+.navbar .icons a {
+    margin: 0 5px;
+    text-decoration: none;
+    font-size: 1.5rem;
+    color: #fff;
+}
+
+
+/* Main Content Container */
+.station-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+/* Station Details Section */
+.station-details {
+    flex: 2;
+}
+
+.station-details img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: -5px;
+}
+
+.station-details h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.station-details p {
+    font-size: 1rem;
+    margin: 5px 0;
+}
+
+/* Reservation Box */
+.reservation-box {
+    flex: 1;
+    background-color: #f3e9ff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.reservation-header {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 15px;
+    padding: 10px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+.time-slots {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.time-slot {
+    padding: 10px 20px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.time-slot.available {
+    background-color: #4caf50;
+    color: #fff;
+}
+
+.time-slot.unavailable {
+    background-color: #e53935;
+    color: #fff;
+    cursor: not-allowed;
+}
+
+.reserve-button {
+    padding: 10px 30px;
+    font-size: 1rem;
+    color: #fff;
+    background-color: #6c63ff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+.reserve-button:hover {
+    background-color: #5744d9;
+}
+
+.legend {
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
+
+.available-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background-color: #4caf50;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.unavailable-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background-color: #e53935;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+/* Popup */
+.popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    width: 300px;
+}
+
+.popup-content {
+    text-align: center;
+}
+
+.qr-code {
+    width: 100px;
+    height: 100px;
+    margin: 10px auto;
+}
+
+.note {
+    color: #6c63ff;
+}
+/* Popup Styling */
+.popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    width: 300px;
+    text-align: center;
+}
+
+.popup-content h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.popup-content p {
+    font-size: 1rem;
+    margin: 5px 0;
+}
+
+.qr-code {
+    width: 100px;
+    height: 100px;
+    margin: 10px auto;
+}
+
+.note {
+    color: #6c63ff;
+    font-size: 0.9rem;
+    margin-top: 10px;
+    cursor: pointer;
+}
